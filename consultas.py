@@ -11,4 +11,14 @@ def listar_gastos(gastos):
             print(f"Valor: ${gasto['valor']:.2f}")
 
         print("------------------------------")
-        
+
+def ver_total(gastos):
+    print("\n--- TOTAL GASTADO ---")
+
+    total = 0
+
+    for gasto in gastos:
+        total += gasto["valor"]
+
+    print(f"Gastos registrados: {len(gastos)}")
+    print(f"Total gastado: ${total:.2f}")
