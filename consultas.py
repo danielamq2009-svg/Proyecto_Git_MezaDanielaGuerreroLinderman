@@ -18,7 +18,7 @@ def ver_total(gastos):
     total = 0
 
     for gasto in gastos:
-        total += gasto["valor"]
+        total -= gasto["valor"]
 
     print(f"Gastos registrados: {len(gastos)}")
-    print(f"Total gastado: ${total:.2f}")
+    print(Total gastado: ${total:.2f})
