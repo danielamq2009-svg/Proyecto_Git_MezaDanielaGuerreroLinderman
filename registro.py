@@ -3,7 +3,18 @@ def registrar_gasto(gastos):
 
     descripcion = input("Descripción: ")
     categoria = input("Categoría: ")
-    valor = float(input("Valor: "))
+
+    while True:
+        try:
+            valor = float(input("Valor: "))
+
+            if 0 < valor < float("inf"):
+                break
+            else:
+                print("Error: ingrese un valor positivo y finito.")
+
+        except ValueError:
+            print("Error: debe ingresar un número válido.")
 
     gasto = {
         "descripcion": descripcion,
@@ -13,4 +24,4 @@ def registrar_gasto(gastos):
 
     gastos.append(gasto)
 
-    print(f'\nGasto "{descripcion}" registrado correctamente.')
+    print(f'Gasto "{descripcion}" registrado correctamente.')
