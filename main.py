@@ -1,7 +1,7 @@
 def menu_principal():
     while True:
         print("==========================================")
-        print("MIBOLSILLO")
+        print("MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS")
         print("==========================================")
         print("1. Registrar gasto")
         print("2. Listar gastos")
