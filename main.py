@@ -1,4 +1,10 @@
+from registro import registrar_gasto
+from consultas import listar_gastos, ver_total
+
+
 def menu_principal():
+    gastos = []
+
     while True:
         print("==========================================")
         print("MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS")
@@ -13,13 +19,18 @@ def menu_principal():
 
         match opcion:
             case "1":
-                print("Funcionalidad pendiente")
+                registrar_gasto(gastos)
+
             case "2":
-                print("Funcionalidad pendiente")
+                listar_gastos(gastos)
+
             case "3":
-                print("Funcionalidad pendiente")
+                ver_total(gastos)
+
             case "4":
+                print("Gracias por utilizar MiBolsillo.")
                 break
+
             case _:
                 print("Opción inválida")
 
