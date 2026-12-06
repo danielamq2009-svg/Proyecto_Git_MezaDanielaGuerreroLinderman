@@ -51,7 +51,7 @@ Utilizamos git config --global para establecer nuestras identidades mediante las
 
 **Linderman:** configuré mi nombre de usuario y correo. En mi captura se visualizan ambos valores y la consulta de configuración.
 
-**Evidencias de configuración (2)**
+**Evidencias de configuración (3)**
 
 **Evidencia 01 — Daniela: Configuración inicial en Mac: se observa que el correo se escribió en user.name por error; user.email ya figuraba configurado.**
 
@@ -61,6 +61,10 @@ Utilizamos git config --global para establecer nuestras identidades mediante las
 
 ![Consulta de configuración y creación de la carpeta MiBolsillo.](evidencias/01-configuracion/d02-creacion-carpeta-mac.jpg)
 
+**Evidencia 03 — Linderman: Versión de Git, configuración de user.name y user.email y consulta con git config --list.**
+
+![Versión de Git, configuración de user.name y user.email y consulta con git config --list.](evidencias/01-configuracion/l20-configuracion-linderman.png)
+
 ## 5. Repositorio local y remoto
 
 **Daniela:** creé la carpeta de trabajo e inicialicé el repositorio local con git init. Vinculé el remoto de nuestro equipo con git remote add origin y publiqué la rama principal con git push -u origin main desde la copia de trabajo definitiva.
@@ -69,19 +73,19 @@ Utilizamos git config --global para establecer nuestras identidades mediante las
 
 **Inicialización, vinculación y primer push (4)**
 
-**Evidencia 03 — Daniela: Inicialización local con git init y consulta del estado en main.**
+**Evidencia 04 — Daniela: Inicialización local con git init y consulta del estado en main.**
 
 ![Inicialización local con git init y consulta del estado en main.](evidencias/02-repositorio/d03-git-init.jpg)
 
-**Evidencia 04 — Daniela: Preparación de .gitignore y vinculación inicial con git remote add origin.**
+**Evidencia 05 — Daniela: Preparación de .gitignore y vinculación inicial con git remote add origin.**
 
 ![Preparación de .gitignore y vinculación inicial con git remote add origin.](evidencias/02-repositorio/d04-remote-add-origin.jpg)
 
-**Evidencia 05 — Daniela: Contenido de .gitignore y publicación con git push -u origin main en la copia de trabajo definitiva.**
+**Evidencia 06 — Daniela: Contenido de .gitignore y publicación con git push -u origin main en la copia de trabajo definitiva.**
 
 ![Contenido de .gitignore y publicación con git push -u origin main en la copia de trabajo definitiva.](evidencias/02-repositorio/d05-gitignore-primer-push.jpg)
 
-**Evidencia 06 — Daniela: Menú base, archivos Python y push de la estructura inicial.**
+**Evidencia 07 — Daniela: Menú base, archivos Python y push de la estructura inicial.**
 
 ![Menú base, archivos Python y push de la estructura inicial.](evidencias/02-repositorio/d06-menu-base-push.jpg)
 
@@ -92,6 +96,24 @@ Utilizamos git config --global para establecer nuestras identidades mediante las
 **Linderman:** cloné el repositorio de nuestro equipo mediante git clone.
 
 Durante el desarrollo utilizamos git pull para recibir los cambios, git push para publicar nuestros commits y git status para consultar el estado de las copias locales. También trabajamos con la interfaz Source Control de Visual Studio Code. Nuestras capturas de las etapas posteriores muestran el proceso de sincronización.
+
+**Clonación y repositorio público (4)**
+
+**Evidencia 08 — Linderman: Comando git clone del repositorio de la pareja y recepción de objetos.**
+
+![Comando git clone del repositorio de la pareja y recepción de objetos.](evidencias/03-clonacion/l01-clone-terminal.png)
+
+**Evidencia 09 — Linderman: Clonación, estado limpio e historial de la estructura inicial.**
+
+![Clonación, estado limpio e historial de la estructura inicial.](evidencias/03-clonacion/l02-clone-status-log.png)
+
+**Evidencia 10 — Linderman: Clonación inicial y archivos recibidos en el explorador de VS Code.**
+
+![Clonación inicial y archivos recibidos en el explorador de VS Code.](evidencias/03-clonacion/l19-clone-explorador.png)
+
+**Evidencia 11 — Linderman: Repositorio público en GitHub con archivos iniciales y actividad de la rama de consultas.**
+
+![Repositorio público en GitHub con archivos iniciales y actividad de la rama de consultas.](evidencias/03-clonacion/l05-repositorio-publico.jpeg)
 
 ## 7. Ramas y desarrollo de funcionalidades
 
@@ -106,15 +128,23 @@ Creamos nuestras ramas con git branch, cambiamos a ellas mediante git checkout y
 
 **Linderman:** actualicé main, creé feature/listar-total y cambié a ella mediante git checkout. Implementé listar\_gastos(gastos) para recorrer los registros y ver\_total(gastos) para acumular sus valores.
 
-**Creación de ramas y desarrollo (2)**
+**Creación de ramas y desarrollo (4)**
 
-**Evidencia 07 — Daniela: Cambio a feature/registrar-gasto y comprobación de la rama activa; también se observa un intento con nombre incorrecto.**
+**Evidencia 12 — Daniela: Cambio a feature/registrar-gasto y comprobación de la rama activa; también se observa un intento con nombre incorrecto.**
 
 ![Cambio a feature/registrar-gasto y comprobación de la rama activa; también se observa un intento con nombre incorrecto.](evidencias/04-ramas/d07-checkout-registrar-gasto.jpg)
 
-**Evidencia 08 — Daniela: Implementación de registrar_gasto y push de la rama. La terminal muestra los intentos iniciales de ejecución en zsh.**
+**Evidencia 13 — Linderman: Actualización de main, creación y cambio a feature/listar-total.**
+
+![Actualización de main, creación y cambio a feature/listar-total.](evidencias/04-ramas/l03-creacion-listar-total.png)
+
+**Evidencia 14 — Daniela: Implementación de registrar_gasto y push de la rama. La terminal muestra los intentos iniciales de ejecución en zsh.**
 
 ![Implementación de registrar_gasto y push de la rama. La terminal muestra los intentos iniciales de ejecución en zsh.](evidencias/05-desarrollo/d08-registro-push.jpg)
+
+**Evidencia 15 — Linderman: Función listar_gastos y publicación de cambios en feature/listar-total.**
+
+![Función listar_gastos y publicación de cambios en feature/listar-total.](evidencias/05-desarrollo/l04-listado-gastos-push.jpeg)
 
 ## 8. Commits e historial
 
@@ -141,6 +171,20 @@ El historial incluye también los mensajes automáticos Initial commit y Merge b
 
 Identifiqué el commit de prueba en el historial, realicé la reversión mediante git revert y publiqué la corrección con git push. Durante el proceso tuve errores de escritura y apareció un aviso de bloqueo de HEAD. El push posterior muestra el avance desde 9bc729a hasta 9648b48; en mi gráfico se conserva el commit de prueba junto al commit revert. Restauré la operación total += gasto\["valor"\].
 
+**Error publicado y reversión (3)**
+
+**Evidencia 16 — Linderman: Error intencional publicado: resta en lugar de suma; se observa el commit test y el push hasta 9bc729a.**
+
+![Error intencional publicado: resta en lugar de suma; se observa el commit test y el push hasta 9bc729a.](evidencias/06-revert/l06-error-intencional-push.jpeg)
+
+**Evidencia 17 — Linderman: Intentos de git revert, aviso de referencia HEAD y push de 9bc729a a 9648b48; código con suma restaurada.**
+
+![Intentos de git revert, aviso de referencia HEAD y push de 9bc729a a 9648b48; código con suma restaurada.](evidencias/06-revert/l07-revert-push.jpeg)
+
+**Evidencia 18 — Linderman: Publicación del título alternativo; en el gráfico aparecen test y revert.**
+
+![Publicación del título alternativo; en el gráfico aparecen test y revert.](evidencias/07-conflicto/l09-titulo-linderman-push.jpeg)
+
 ## 10. Fusión de ramas y resolución del conflicto
 
 Realizamos las fusiones definitivas de las ramas de trabajo hacia main mediante git merge, utilizando Git local y Visual Studio Code.
@@ -151,11 +195,11 @@ Realizamos las fusiones definitivas de las ramas de trabajo hacia main mediante 
 
 **Primer merge (2)**
 
-**Evidencia 09 — Daniela: Título institucional elegido por Daniela y publicación de su cambio en feature/registrar-gasto.**
+**Evidencia 19 — Daniela: Título institucional elegido por Daniela y publicación de su cambio en feature/registrar-gasto.**
 
 ![Título institucional elegido por Daniela y publicación de su cambio en feature/registrar-gasto.](evidencias/07-conflicto/d10-titulo-daniela-push.jpg)
 
-**Evidencia 10 — Daniela: Primer merge de feature/registrar-gasto: el gráfico muestra el commit local; el editor quedó abierto y había cambios pendientes de sincronizar.**
+**Evidencia 20 — Daniela: Primer merge de feature/registrar-gasto: el gráfico muestra el commit local; el editor quedó abierto y había cambios pendientes de sincronizar.**
 
 ![Primer merge de feature/registrar-gasto: el gráfico muestra el commit local; el editor quedó abierto y había cambios pendientes de sincronizar.](evidencias/06-merge/d11-primer-merge.jpg)
 
@@ -178,19 +222,29 @@ El conflicto real presentó estas dos alternativas:
 
 **Linderman:** recibí los cambios mediante pull y comprobé que mi módulo de consultas se había incorporado a main.
 
-**Conflicto antes y después de resolver (3)**
+**Conflicto antes y después de resolver (5)**
 
-**Evidencia 11 — Daniela: Daniela actualiza main y descarga feature/listar-total, con los commits de Linderman visibles.**
+**Evidencia 21 — Linderman: Título alternativo de Linderman y actualización de referencias remotas.**
+
+![Título alternativo de Linderman y actualización de referencias remotas.](evidencias/07-conflicto/l08-titulo-linderman-pull.jpeg)
+
+Véase la **evidencia 18 — Linderman**, presentada anteriormente.
+
+**Evidencia 22 — Daniela: Daniela actualiza main y descarga feature/listar-total, con los commits de Linderman visibles.**
 
 ![Daniela actualiza main y descarga feature/listar-total, con los commits de Linderman visibles.](evidencias/06-merge/d12-pull-rama-listar-total.jpg)
 
-**Evidencia 12 — Daniela: Conflicto real de main.py: Current e Incoming y las opciones del editor de VS Code.**
+**Evidencia 23 — Daniela: Conflicto real de main.py: Current e Incoming y las opciones del editor de VS Code.**
 
 ![Conflicto real de main.py: Current e Incoming y las opciones del editor de VS Code.](evidencias/07-conflicto/d13-conflicto-real.jpg)
 
-**Evidencia 13 — Daniela: Título institucional conservado, consultas.py incorporado y push del commit de resolución.**
+**Evidencia 24 — Daniela: Título institucional conservado, consultas.py incorporado y push del commit de resolución.**
 
 ![Título institucional conservado, consultas.py incorporado y push del commit de resolución.](evidencias/07-conflicto/d14-resolucion-push.jpg)
+
+**Evidencia 25 — Linderman: Pull de Linderman después de la resolución; incorpora consultas.py y conserva el título institucional.**
+
+![Pull de Linderman después de la resolución; incorpora consultas.py y conserva el título institucional.](evidencias/07-conflicto/l10-pull-resolucion.jpeg)
 
 ## 11. Integración del menú y validación final
 
@@ -198,11 +252,15 @@ El conflicto real presentó estas dos alternativas:
 
 **Linderman:** recibí la integración mediante pull, con las funciones de registro y consultas ya conectadas al menú.
 
-**Integración, ejecución y sincronización (1)**
+**Integración, ejecución y sincronización (2)**
 
-**Evidencia 14 — Daniela: Integración de funciones, ejecución en consola con total de $200000.00 y publicación del cambio.**
+**Evidencia 26 — Daniela: Integración de funciones, ejecución en consola con total de $200000.00 y publicación del cambio.**
 
 ![Integración de funciones, ejecución en consola con total de $200000.00 y publicación del cambio.](evidencias/08-integracion/d15-menu-integrado-prueba-push.jpg)
+
+**Evidencia 27 — Linderman: Pull de la integración del menú principal, con las funciones importadas.**
+
+![Pull de la integración del menú principal, con las funciones importadas.](evidencias/08-integracion/l11-pull-menu-integrado.jpeg)
 
 ### 11.1 Rama de corrección
 
@@ -212,15 +270,31 @@ El conflicto real presentó estas dos alternativas:
 
 Finalmente, sincronizamos nuestras copias con la versión integrada.
 
-**Creación, publicación, merge y versión final (2)**
+**Creación, publicación, merge y versión final (6)**
 
-**Evidencia 15 — Daniela: Descarga y merge de fix/validar-valor en main mediante fast-forward.**
+**Evidencia 28 — Linderman: Creación y cambio a fix/validar-valor antes de modificar el registro.**
+
+![Creación y cambio a fix/validar-valor antes de modificar el registro.](evidencias/09-validacion/l12-creacion-rama-fix.jpeg)
+
+**Evidencia 29 — Linderman: Commit de validación en el gráfico y git push -u origin fix/validar-valor.**
+
+![Commit de validación en el gráfico y git push -u origin fix/validar-valor.](evidencias/09-validacion/l13-publicacion-rama-fix.jpeg)
+
+**Evidencia 30 — Daniela: Descarga y merge de fix/validar-valor en main mediante fast-forward.**
 
 ![Descarga y merge de fix/validar-valor en main mediante fast-forward.](evidencias/09-validacion/d16-merge-fix-fast-forward.jpg)
 
-**Evidencia 16 — Daniela: Historial con la validación, integración y resolución del conflicto; main y origin/main apuntan al mismo commit.**
+**Evidencia 31 — Daniela: Historial con la validación, integración y resolución del conflicto; main y origin/main apuntan al mismo commit.**
 
 ![Historial con la validación, integración y resolución del conflicto; main y origin/main apuntan al mismo commit.](evidencias/09-validacion/d17-historial-final-daniela.jpg)
+
+**Evidencia 32 — Linderman: Actualización de main con la validación mediante fast-forward.**
+
+![Actualización de main con la validación mediante fast-forward.](evidencias/09-validacion/l14-pull-version-final.jpeg)
+
+**Evidencia 33 — Linderman: Historial final: commit de validación y commits de integración y resolución del conflicto.**
+
+![Historial final: commit de validación y commits de integración y resolución del conflicto.](evidencias/09-validacion/l15-historial-final-linderman.jpeg)
 
 ## 12. Eliminación de ramas
 
@@ -230,15 +304,23 @@ Después de integrar las funcionalidades, eliminamos nuestras ramas de trabajo d
 
 **Linderman:** eliminé mis ramas locales feature/listar-total y fix/validar-valor. En mi comprobación final aparece únicamente main.
 
-**Eliminación local y remota (2)**
+**Eliminación local y remota (4)**
 
-**Evidencia 17 — Daniela: Eliminación local de las tres ramas requeridas. Aún figura una rama adicional llamada checkout.**
+**Evidencia 34 — Daniela: Eliminación local de las tres ramas requeridas. Aún figura una rama adicional llamada checkout.**
 
 ![Eliminación local de las tres ramas requeridas. Aún figura una rama adicional llamada checkout.](evidencias/10-eliminacion/d18-eliminacion-local-daniela.jpg)
 
-**Evidencia 18 — Daniela: Selector de VS Code para eliminar la rama remota feature/registrar-gasto; se observa también el menú integrado.**
+**Evidencia 35 — Daniela: Selector de VS Code para eliminar la rama remota feature/registrar-gasto; se observa también el menú integrado.**
 
 ![Selector de VS Code para eliminar la rama remota feature/registrar-gasto; se observa también el menú integrado.](evidencias/10-eliminacion/d19-eliminacion-remota-vscode.jpg)
+
+**Evidencia 36 — Linderman: Eliminación local de feature/listar-total y fix/validar-valor.**
+
+![Eliminación local de feature/listar-total y fix/validar-valor.](evidencias/10-eliminacion/l16-eliminacion-local-linderman.jpeg)
+
+**Evidencia 37 — Linderman: Verificación de ramas locales: solamente main.**
+
+![Verificación de ramas locales: solamente main.](evidencias/10-eliminacion/l17-verificacion-rama-main.jpeg)
 
 ## 13. Uso de .gitignore
 
@@ -253,9 +335,15 @@ Incorporamos el archivo .gitignore al inicio de nuestro historial definitivo. En
 
 **Linderman:** comprobé su funcionamiento creando el archivo temporal prueba.tmp y consultando git status. En mi evidencia final el árbol de trabajo aparece limpio. Con estas exclusiones mantenemos los archivos temporales y la caché de Python fuera del control de versiones.
 
-Véase la **evidencia 05 — Daniela**, presentada anteriormente.
+**Configuración y prueba de exclusiones (1)**
 
-**Evidencia 19 — Daniela: Configuración final de .gitignore después de eliminar la exclusión de gastos.txt.**
+Véase la **evidencia 06 — Daniela**, presentada anteriormente.
+
+**Evidencia 38 — Linderman: Reglas de .gitignore, archivo de prueba y estado final limpio tras ajustar/revisar la prueba.**
+
+![Reglas de .gitignore, archivo de prueba y estado final limpio tras ajustar/revisar la prueba.](evidencias/11-gitignore/l18-prueba-archivo-temporal.jpeg)
+
+**Evidencia 39 — Daniela: Configuración final de .gitignore después de eliminar la exclusión de gastos.txt.**
 
 ![Configuración final de .gitignore después de eliminar la exclusión de gastos.txt.](evidencias/11-gitignore/d20-retiro-exclusion-gastos.png)
 
@@ -270,7 +358,7 @@ Véase la **evidencia 05 — Daniela**, presentada anteriormente.
 - Salida: La opción 4 finaliza la ejecución con el mensaje de despedida.
 - Validación de valores: La corrección incorporada a main está destinada a rechazar valores negativos, cero y entradas no numéricas.
 
-Véase la **evidencia 14 — Daniela**, presentada anteriormente.
+Véase la **evidencia 26 — Daniela**, presentada anteriormente.
 
 ## 15. Comandos y herramientas de Git utilizados
 
